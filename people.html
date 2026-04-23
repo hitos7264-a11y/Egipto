@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e6091">
+<title>人物図鑑 ｜古代エジプト史</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .era-filter { display:flex; flex-wrap:wrap; gap:6px; padding:0 16px 16px; }
+  .era-filter button {
+    background: var(--c-cream); border: 1px solid var(--c-gold);
+    color: var(--c-ink); font-size: 0.78rem; padding: 6px 12px;
+    border-radius: 20px; cursor: pointer; font-family: var(--font-sans);
+  }
+  .era-filter button.active {
+    background: var(--c-nile); color: var(--c-papyrus-light); border-color: var(--c-nile);
+  }
+  .people-list { padding: 0 16px 20px; display: flex; flex-direction: column; gap: 12px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">
+    <svg class="ankh" viewBox="0 0 24 24" fill="none"><path d="M12 2 a5 5 0 0 1 5 5 a5 5 0 0 1 -5 5 a5 5 0 0 1 -5 -5 a5 5 0 0 1 5 -5 z" stroke="#d4a017" stroke-width="1.6"/><path d="M6 14 h12 M12 12 v10" stroke="#d4a017" stroke-width="1.6" stroke-linecap="round"/></svg>
+    古代エジプト史
+  </a>
+  <button class="menu-btn" aria-label="メニューを開く">☰</button>
+</header>
+
+<div class="side-backdrop"></div>
+<nav class="side-menu" aria-label="サイトメニュー">
+  <button class="close-btn" aria-label="閉じる">×</button>
+  <h2>メニュー</h2>
+  <ul>
+    <li><a href="index.html"><span class="ic">𓉔</span>トップ</a></li>
+    <li><a href="part1-intro.html"><span class="ic">Ⅰ</span>第Ⅰ部 ナイルと文明の誕生</a></li>
+    <li><a href="part2-old-kingdom.html"><span class="ic">Ⅱ</span>第Ⅱ部 古王国</a></li>
+    <li><a href="part3-middle-kingdom.html"><span class="ic">Ⅲ</span>第Ⅲ部 中王国</a></li>
+    <li><a href="part4-new-kingdom.html"><span class="ic">Ⅳ</span>第Ⅳ部 新王国</a></li>
+    <li><a href="timeline.html"><span class="ic">𓎛</span>年表</a></li>
+    <li><a href="people.html"><span class="ic">𓀀</span>人物図鑑</a></li>
+    <li><a href="glossary.html"><span class="ic">𓂋</span>用語集</a></li>
+    <li><a href="corrections.html"><span class="ic">✓</span>訂正レポート</a></li>
+  </ul>
+</nav>
+
+<section class="chapter-hero">
+  <div class="crumbs">CHARACTERS</div>
+  <h1>𓀀 人物図鑑 𓀁</h1>
+  <p class="epigraph">歴史を動かしたファラオ、王妃、賢人たち</p>
+</section>
+
+<div class="era-filter" id="era-filter">
+  <button class="active" data-era="all">すべて</button>
+  <button data-era="pre">先王朝・統一</button>
+  <button data-era="old">古王国</button>
+  <button data-era="middle">中王国</button>
+  <button data-era="new">新王国</button>
+  <button data-era="foreign">外部の人</button>
+</div>
+
+<div class="people-list" id="people-list">
+
+  <!-- 先王朝・統一 -->
+  <div class="person-card" data-era="pre">
+    <div class="avatar">𓆛</div>
+    <div>
+      <div class="name">ナルメル王</div>
+      <div class="reign">前3100年頃 ─ 第1王朝初代とされる王</div>
+      <div class="desc">「怒れる鯰(なまず)」の意。上下エジプト統一の立役者。有名な「ナルメルのパレット」で、白冠と赤冠の両方をかぶる姿が描かれる。マネトのいう初代王「メネス」と同一人物という説が有力。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="pre">
+    <div class="avatar">𓉐</div>
+    <div>
+      <div class="name">ホル・アハ</div>
+      <div class="reign">第1王朝初期</div>
+      <div class="desc">最初の戦闘的ファラオと呼ばれる。軍事力に加え、地方豪族の取り込み、中近東との交易、宗教的統合を駆使した「国づくりの天才」。</div>
+    </div>
+  </div>
+
+  <!-- 古王国 -->
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓉴</div>
+    <div>
+      <div class="name">ジェセル王</div>
+      <div class="reign">前2667年頃 ─ 前2648年頃（第3王朝）</div>
+      <div class="desc">サッカラに世界最古の石造巨大建築「階段ピラミッド」を築かせた古王国の幕開けの王。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓂀</div>
+    <div>
+      <div class="name">イムホテプ</div>
+      <div class="reign">ジェセル王の宰相・建築家</div>
+      <div class="desc">庶民出身の万能の知識人。建築家・医師・数学者・天文学者・詩人・神官。後世に知恵と医術の神として神格化される稀有な存在。ギリシア人は医神アスクレピオスと同一視した。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓊃</div>
+    <div>
+      <div class="name">スネフェル王</div>
+      <div class="reign">前2613年頃 ─ 前2589年頃（第4王朝創始者）</div>
+      <div class="desc">ピラミッドの「試行錯誤の王」。メイドゥム(崩落)、屈折ピラミッド、赤いピラミッドと進化させ、真の四角錐ピラミッドを世界で初めて完成させた。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓉼</div>
+    <div>
+      <div class="name">クフ王（ギリシア名ケオプス）</div>
+      <div class="reign">前2589年頃 ─ 前2566年頃</div>
+      <div class="desc">ギザの大ピラミッド(高さ146.6m)を建てた王。ヘロドトスは暴君と書いたが、「メレルの日記」等の発見で、現代では徴用労働者が誇りをもって働く組織的プロジェクトの首長として再評価されている。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓁷</div>
+    <div>
+      <div class="name">カフラー王</div>
+      <div class="reign">前2558年頃 ─ 前2532年頃</div>
+      <div class="desc">クフの息子。ギザ第二ピラミッドと大スフィンクスの主。王冠にホルスの鷹を組み込み、自らを神格化。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓁹</div>
+    <div>
+      <div class="name">メンカウラー王</div>
+      <div class="reign">前2532年頃 ─ 前2503年頃</div>
+      <div class="desc">ギザ第三ピラミッド(約65m)の主。先代の半分以下の規模は、王権から神官団への財政シフトの兆しとも言われる。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓋴</div>
+    <div>
+      <div class="name">ウナス王</div>
+      <div class="reign">前2353年頃 ─ 前2323年頃（第5王朝最後の王）</div>
+      <div class="desc">サッカラのピラミッドの玄室壁面に、人類最古級の宗教文書「ピラミッドテクスト」を刻ませた最初の王。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓂝</div>
+    <div>
+      <div class="name">ペピ2世ネフェルカラー</div>
+      <div class="reign">6歳で即位。在位90年以上（諸説あり）</div>
+      <div class="desc">「美しきラーのカー」の意。人類史上最長クラスの治世を誇るが、長すぎる治世が後継者問題と地方分権を招き、古王国崩壊の引き金となる。ハルクフにピグミーの話を書いた手紙で有名。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="old">
+    <div class="avatar">𓌙</div>
+    <div>
+      <div class="name">ハルクフ</div>
+      <div class="reign">第6王朝 アスワンのノマルク</div>
+      <div class="desc">ヌビアへ何度も遠征し、象牙・黒檀・乳香・ピグミー族の人までを王のもとに運んだダイナミックな地方領主。自身の墓に航海記録が残る。</div>
+    </div>
+  </div>
+
+  <!-- 中王国 -->
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓌸</div>
+    <div>
+      <div class="name">メンチュヘテプ2世</div>
+      <div class="reign">前2060年頃 ─ 前2009年頃（第11王朝）</div>
+      <div class="desc">第一中間期の混乱を終わらせ、40年近くかけてエジプトを再統一した「中王国の父」。<strong>即位名は生涯「ネブヘペトレー」のまま</strong>で、統一を記念して<strong>ホルス名を「センマタウイ」に改めた</strong>（※よくある「即位名を変えた」は誤り）。デイル・エル・バハリに階段状葬祭殿を築く。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓇋</div>
+    <div>
+      <div class="name">アメンエムハト1世</div>
+      <div class="reign">前1991年頃 ─ 前1962年頃（第12王朝創始者）</div>
+      <div class="desc">元宰相から王へ。新首都イティタウィを建設し、共同統治制度を発明。皮肉にも自身の護衛に夜中に暗殺された。「アメンエムハトの教訓」はその声を後世に伝える。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓊃</div>
+    <div>
+      <div class="name">センウセレト1世</div>
+      <div class="reign">前1971年頃 ─ 前1926年頃</div>
+      <div class="desc">父の暗殺を乗り越え、ヌビアへ進出。治世18年に<strong>第二急湍（セカンド・カタラクト）</strong>まで到達しブヘン要塞を築いた（※「第三急湍まで」は誤り）。カルナック神殿の整備者。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓈘</div>
+    <div>
+      <div class="name">センウセレト2世</div>
+      <div class="reign">前1897年頃 ─ 前1878年頃</div>
+      <div class="desc">ファイユーム盆地の大開発を始めた王。運河と排水で巨大な新しい農地を創出。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓀯</div>
+    <div>
+      <div class="name">センウセレト3世</div>
+      <div class="reign">前1878年頃 ─ 前1839年頃</div>
+      <div class="desc">武勇の王。ヌビアに4度の大遠征。国内ではノモス制を廃止し三大行政区画へ再編、地方領主を抑え込んだ。疲れとしわを刻んだ「大人の顔」の彫像で有名。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓊽</div>
+    <div>
+      <div class="name">アメンエムハト3世</div>
+      <div class="reign">前1839年頃 ─ 前1814年頃</div>
+      <div class="desc">中王国文化・経済の絶頂期を築く。ハワラのピラミッドと、ヘロドトスが驚嘆した巨大葬祭殿「ラビリントス」の主。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="middle">
+    <div class="avatar">𓆊</div>
+    <div>
+      <div class="name">ソベクネフェルウ</div>
+      <div class="reign">前1806年頃 ─ 前1802年頃</div>
+      <div class="desc">確実にファラオであったと確認できる最初の女性王。約4年の治世で第12王朝は幕を下ろす。名は「ソベク（ワニ神）の美」。</div>
+    </div>
+  </div>
+
+  <!-- 新王国 -->
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓇾</div>
+    <div>
+      <div class="name">アハメス1世</div>
+      <div class="reign">前1550年頃 ─ 前1525年頃（第18王朝創始者）</div>
+      <div class="desc">10歳で即位。兄カーモセの遺志を継ぎ、チャル要塞封鎖でヒクソスを弱らせ、4度の攻撃でアヴァリス陥落、シャルヘン3年包囲を経てヒクソス完全追放。新王国を開く。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓇳</div>
+    <div>
+      <div class="name">ハトシェプスト</div>
+      <div class="reign">前1479年頃 ─ 前1458年頃</div>
+      <div class="desc">新王国きっての女性ファラオ。男性王の装束と付け髭を纏い、プント遠征とデイル・エル・バハリ葬祭殿で知られる。「神の娘」神話では、<strong>アメン=ラーが父トトメス1世の姿を借りて、母アーメスの寝室を訪れた</strong>という筋書きが広められた（※「母の姿を借りた」は誤り）。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓃻</div>
+    <div>
+      <div class="name">トトメス3世</div>
+      <div class="reign">前1479年 ─ 前1425年</div>
+      <div class="desc">17回の遠征をすべて勝利。メギドの戦いでアルナ山道の奇襲作戦を成功させ、エウフラテスを越えミタンニと対峙。エジプト史上最大の版図を築いた「エジプトのナポレオン」。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓇋</div>
+    <div>
+      <div class="name">アメンホテプ3世</div>
+      <div class="reign">前1388年頃 ─ 前1351年頃</div>
+      <div class="desc">新王国の絶頂期の王。戦わず外交で超大国の地位を保つ。マルカタ宮殿、メムノンの巨像、アマルナ文書の中心人物。王妃ティイと強い絆。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓇳</div>
+    <div>
+      <div class="name">アクエンアテン（元アメンホテプ4世）</div>
+      <div class="reign">前1353年頃 ─ 前1336年頃</div>
+      <div class="desc">太陽円盤アテンを唯一神として崇める宗教革命を断行。人類最古級の一神教の一つと評される。新首都アケトアテンを砂漠に建設。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓌢</div>
+    <div>
+      <div class="name">ネフェルティティ</div>
+      <div class="reign">アマルナ時代の王妃</div>
+      <div class="desc">「美しい人が来た」の意。単独で儀礼や敵を討つポーズまで彫られた異例の王妃。ベルリンのノイエス博物館の彩色胸像で世界的に有名。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓋹</div>
+    <div>
+      <div class="name">ツタンカーメン</div>
+      <div class="reign">前1333年頃 ─ 前1323年頃（9歳で即位）</div>
+      <div class="desc">アテン一神教を捨て多神教復活を宣言した少年王。18歳で夭折。1922年のハワード・カーターによる王家の谷KV62発見で世界を魅了。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓀠</div>
+    <div>
+      <div class="name">ホルエムヘブ</div>
+      <div class="reign">アマルナ後期の将軍、のち王</div>
+      <div class="desc">アマルナ4王（アクエンアテン、スメンクカラー、ツタンカーメン、アイ）の名を王名表から削り、アマルナ時代30年を歴史から抹消した張本人。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓁐</div>
+    <div>
+      <div class="name">セティ1世</div>
+      <div class="reign">前1294年頃 ─ 前1279年頃</div>
+      <div class="desc">第19王朝2代目。アジア領土回復のため遠征を重ね、新王国芸術の到達点と評される王家の谷の壮麗な墓を残した。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓇳</div>
+    <div>
+      <div class="name">ラメセス2世（大王）</div>
+      <div class="reign">前1279年 ─ 前1213年（<strong>66年2か月</strong>）</div>
+      <div class="desc">エジプト史上最長クラスの治世。カデシュの戦い、人類最古の平和条約、ピ=ラメセス、アブ・シンベル、ラメセウム──伝説的な建築王。13〜14回のセド祭を祝い、存命中から神として崇拝された。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓄟</div>
+    <div>
+      <div class="name">ラメセス3世</div>
+      <div class="reign">前1186年頃 ─ 前1155年頃</div>
+      <div class="desc">第20王朝2代目。「最後の偉大なファラオ」。ジャハイ・デルタの戦いで海の民を撃退するも、王宮でハーレム陰謀事件により暗殺された。治世29年には人類史上初の記録された労働ストライキが発生。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="new">
+    <div class="avatar">𓇹</div>
+    <div>
+      <div class="name">ラメセス11世</div>
+      <div class="reign">前1106年頃 ─ 前1078/1068年頃</div>
+      <div class="desc">新王国最後の王。国は実質二分。治世19年に「ウヘム・メスト(再生)」を宣言するも名ばかり。死後、第三中間期へ突入。</div>
+    </div>
+  </div>
+
+  <!-- 外部の人 -->
+  <div class="person-card" data-era="foreign">
+    <div class="avatar">𓀗</div>
+    <div>
+      <div class="name">ヘロドトス</div>
+      <div class="reign">前484年頃 ─ 前425年頃</div>
+      <div class="desc">ハリカルナッソス出身のギリシア人歴史家。『ヒストリアイ』(全9巻)の著者。第2巻「エウテルペ」でエジプトを詳述。キケロに「歴史の父」、皮肉屋には「嘘の父」と呼ばれる。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="foreign">
+    <div class="avatar">𓏞</div>
+    <div>
+      <div class="name">マネト（マネトン）</div>
+      <div class="reign">前3世紀</div>
+      <div class="desc">ギリシア語で著作を残したエジプト人神官。「第〇王朝」という区分方法を発明し、現在のエジプト史の骨組みを作った人物。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="foreign">
+    <div class="avatar">𓍃</div>
+    <div>
+      <div class="name">メレル</div>
+      <div class="reign">クフ王の時代の輸送班リーダー</div>
+      <div class="desc">2013年ワディ・エル＝ジャルフで出土した「メレルの日記」の書き手。トゥラからギザへの化粧石輸送の記録を残し、ピラミッド建設の組織を文字で証明した決定的一次史料となった。</div>
+    </div>
+  </div>
+
+  <div class="person-card" data-era="foreign">
+    <div class="avatar">𓆗</div>
+    <div>
+      <div class="name">ハワード・カーター</div>
+      <div class="reign">1874 ─ 1939</div>
+      <div class="desc">イギリスの考古学者。1922年、王家の谷でツタンカーメンの墓KV62を発見。黄金のマスクなど5000点以上の副葬品を世に出し、20世紀最大の考古学的発見を成し遂げた。</div>
+    </div>
+  </div>
+
+</div>
+
+<nav class="chapter-nav">
+  <a href="index.html" class="prev">
+    <span class="dir">◀ HOME</span>
+    <span class="ttl">トップへ</span>
+  </a>
+  <a href="glossary.html" class="next">
+    <span class="dir">NEXT ▶</span>
+    <span class="ttl">用語集</span>
+  </a>
+</nav>
+
+<footer class="site-footer">
+  <div class="bf">𓋹 古代エジプト史 𓋹</div>
+  <div>ナイルの賜物から新王国の終焉まで</div>
+  <small>2026 ／ モバイル特化 モダンUI</small>
+</footer>
+
+<button class="to-top" aria-label="ページ上部へ戻る">↑</button>
+<script src="js/main.js"></script>
+<script>
+  // 時代フィルタ
+  const btns = document.querySelectorAll('#era-filter button');
+  const cards = document.querySelectorAll('#people-list .person-card');
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    const era = b.dataset.era;
+    cards.forEach(c => {
+      c.style.display = (era === 'all' || c.dataset.era === era) ? '' : 'none';
+    });
+  }));
+</script>
+</body>
+</html>
